@@ -62,7 +62,7 @@
     "three": "0.175.0",
     "typescript": "5.4.2",
     "vite": "5.1.6",
-    "vite-plugin-dts": "3.7.3",
+    "vite-plugin-dts": "4.5.4",
     "web-ifc": "0.0.74"
   },
   "peerDependencies": {
